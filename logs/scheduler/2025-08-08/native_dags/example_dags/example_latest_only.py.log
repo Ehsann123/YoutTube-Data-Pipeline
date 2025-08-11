@@ -1,0 +1,434 @@
+[2025-08-08T09:03:42.294+0500] {processor.py:161} INFO - Started process (PID=68112) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:03:42.295+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:03:42.297+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:42.296+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:03:42.304+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:03:42.321+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:42.321+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:03:42.340+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:42.340+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:03:42.367+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.079 seconds
+[2025-08-08T09:04:33.203+0500] {processor.py:161} INFO - Started process (PID=68262) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:04:33.213+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:04:33.215+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:33.214+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:04:33.224+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:04:33.241+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:33.241+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:04:33.259+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:33.259+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:04:33.280+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.087 seconds
+[2025-08-08T09:05:31.900+0500] {processor.py:161} INFO - Started process (PID=68468) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:05:31.911+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:05:31.914+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:31.913+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:05:31.929+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:05:31.949+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:31.949+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:05:31.968+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:31.967+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:05:31.988+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.098 seconds
+[2025-08-08T09:06:29.962+0500] {processor.py:161} INFO - Started process (PID=68628) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:06:29.973+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:06:29.976+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:29.974+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:06:29.991+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:06:30.010+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:30.010+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:06:30.028+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:30.028+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:06:30.049+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.097 seconds
+[2025-08-08T09:07:29.991+0500] {processor.py:161} INFO - Started process (PID=68802) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:07:29.994+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:07:29.997+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:29.995+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:07:30.014+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:07:30.034+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:30.034+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:07:30.052+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:30.052+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:07:30.074+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.085 seconds
+[2025-08-08T09:08:31.303+0500] {processor.py:161} INFO - Started process (PID=69008) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:08:31.306+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:08:31.309+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:31.308+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:08:31.322+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:08:31.340+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:31.339+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:08:31.358+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:31.358+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:08:31.380+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.087 seconds
+[2025-08-08T09:09:27.767+0500] {processor.py:161} INFO - Started process (PID=69163) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:09:27.775+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:09:27.777+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:27.776+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:09:27.782+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:09:27.797+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:27.797+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:09:27.815+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:27.815+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:09:27.837+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.073 seconds
+[2025-08-08T09:10:22.879+0500] {processor.py:161} INFO - Started process (PID=69349) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:10:22.889+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:10:22.892+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:22.891+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:10:22.907+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:10:22.928+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:22.928+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:10:22.946+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:22.946+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:10:22.967+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.097 seconds
+[2025-08-08T09:11:23.561+0500] {processor.py:161} INFO - Started process (PID=69523) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:11:23.570+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:11:23.571+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:23.570+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:11:23.578+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:11:23.597+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:23.596+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:11:23.615+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:23.615+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:11:23.636+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.078 seconds
+[2025-08-08T09:12:24.561+0500] {processor.py:161} INFO - Started process (PID=69693) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:12:24.571+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:12:24.573+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:24.572+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:12:24.580+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:12:24.595+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:24.595+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:12:24.613+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:24.613+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:12:24.635+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.077 seconds
+[2025-08-08T09:13:19.317+0500] {processor.py:161} INFO - Started process (PID=69847) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:13:19.325+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:13:19.326+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:19.326+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:13:19.332+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:13:19.347+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:19.347+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:13:19.365+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:19.365+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:13:19.387+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.073 seconds
+[2025-08-08T09:14:17.932+0500] {processor.py:161} INFO - Started process (PID=70013) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:14:17.942+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:14:17.945+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:17.944+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:14:17.957+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:14:17.974+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:17.974+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:14:17.993+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:17.993+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:14:18.015+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.093 seconds
+[2025-08-08T09:15:14.878+0500] {processor.py:161} INFO - Started process (PID=70209) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:15:14.879+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:15:14.880+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:14.880+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:15:14.887+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:15:14.901+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:14.901+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:15:14.919+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:14.919+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:15:14.940+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.067 seconds
+[2025-08-08T09:16:13.681+0500] {processor.py:161} INFO - Started process (PID=70412) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:16:13.690+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:16:13.690+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:13.690+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:16:13.696+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:16:13.711+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:13.710+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:16:13.729+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:13.729+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:16:13.752+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.074 seconds
+[2025-08-08T09:17:20.769+0500] {processor.py:161} INFO - Started process (PID=70918) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:17:20.780+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:17:20.783+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:20.782+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:17:20.798+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:17:20.817+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:20.817+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:17:20.836+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:20.836+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:17:20.858+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.099 seconds
+[2025-08-08T09:18:25.721+0500] {processor.py:161} INFO - Started process (PID=71132) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:18:25.732+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:18:25.734+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:25.733+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:18:25.751+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:18:25.769+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:25.769+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:18:25.787+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:25.787+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:18:25.809+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.097 seconds
+[2025-08-08T09:19:29.609+0500] {processor.py:161} INFO - Started process (PID=71303) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:19:29.620+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:19:29.623+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:29.621+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:19:29.635+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:19:29.653+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:29.652+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:19:29.670+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:29.670+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:19:29.692+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.093 seconds
+[2025-08-08T09:20:30.278+0500] {processor.py:161} INFO - Started process (PID=71496) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:20:30.289+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:20:30.292+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:30.291+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:20:30.308+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:20:30.328+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:30.327+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:20:30.346+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:30.346+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:20:30.373+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.105 seconds
+[2025-08-08T09:21:27.215+0500] {processor.py:161} INFO - Started process (PID=71665) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:21:27.224+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:21:27.227+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:27.226+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:21:27.244+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:21:27.269+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:27.269+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:21:27.287+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:27.287+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:21:27.309+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.097 seconds
+[2025-08-08T09:22:27.995+0500] {processor.py:161} INFO - Started process (PID=71838) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:22:28.005+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:22:28.008+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:28.007+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:22:28.015+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:22:28.030+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:28.030+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:22:28.048+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:28.047+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:22:28.070+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.085 seconds
+[2025-08-08T09:23:31.788+0500] {processor.py:161} INFO - Started process (PID=72018) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:23:31.797+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:23:31.798+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:31.798+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:23:31.804+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:23:31.819+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:31.819+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:23:31.837+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:31.837+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:23:31.858+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.073 seconds
+[2025-08-08T09:24:30.493+0500] {processor.py:161} INFO - Started process (PID=72776) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:24:30.503+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:24:30.505+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:30.504+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:24:30.518+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:24:30.540+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:30.540+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:24:30.559+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:30.558+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:24:30.582+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.096 seconds
+[2025-08-08T09:25:30.079+0500] {processor.py:161} INFO - Started process (PID=73004) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:25:30.080+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:25:30.081+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:30.080+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:25:30.088+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:25:30.106+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:30.106+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:25:30.128+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:30.128+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:25:30.155+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.079 seconds
+[2025-08-08T09:26:22.918+0500] {processor.py:161} INFO - Started process (PID=73165) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:26:22.919+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:26:22.920+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:22.920+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:26:22.927+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:26:22.945+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:22.944+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:26:22.967+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:22.967+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:26:22.996+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.083 seconds
+[2025-08-08T09:27:22.718+0500] {processor.py:161} INFO - Started process (PID=73403) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:27:22.720+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:27:22.721+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:22.720+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:27:22.727+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:27:22.744+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:22.743+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:27:22.763+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:22.763+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:27:22.791+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.076 seconds
+[2025-08-08T09:28:18.800+0500] {processor.py:161} INFO - Started process (PID=73555) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:28:18.809+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:28:18.810+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:18.810+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:28:18.821+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:28:18.840+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:18.840+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:28:18.859+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:18.858+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:28:18.881+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.083 seconds
+[2025-08-08T09:29:18.576+0500] {processor.py:161} INFO - Started process (PID=73727) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:29:18.577+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:29:18.578+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:18.578+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:29:18.584+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:29:18.601+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:18.600+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:29:18.621+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:18.621+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:29:18.644+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.071 seconds
+[2025-08-08T09:30:13.036+0500] {processor.py:161} INFO - Started process (PID=73918) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:30:13.037+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:30:13.038+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:13.038+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:30:13.044+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:30:13.061+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:13.061+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:30:13.080+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:13.080+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:30:13.104+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.071 seconds
+[2025-08-08T09:31:12.441+0500] {processor.py:161} INFO - Started process (PID=74685) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:31:12.442+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:31:12.443+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:12.443+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:31:12.449+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:31:12.465+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:12.465+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:31:12.484+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:12.484+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:31:12.510+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.072 seconds
+[2025-08-08T09:32:14.880+0500] {processor.py:161} INFO - Started process (PID=74906) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:32:14.885+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:32:14.886+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:14.886+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:32:14.899+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:32:14.919+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:14.919+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:32:14.939+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:14.939+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:32:14.965+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.091 seconds
+[2025-08-08T09:33:12.275+0500] {processor.py:161} INFO - Started process (PID=75058) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:33:12.277+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:33:12.278+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:12.277+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:33:12.285+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:33:12.304+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:12.304+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:33:12.329+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:12.329+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:33:12.357+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.086 seconds
+[2025-08-08T09:34:08.814+0500] {processor.py:161} INFO - Started process (PID=76151) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:34:08.815+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:34:08.816+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:08.815+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:34:08.823+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:34:08.843+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:08.843+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:34:08.864+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:08.864+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:34:08.891+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.080 seconds
+[2025-08-08T09:35:08.963+0500] {processor.py:161} INFO - Started process (PID=76496) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:35:08.972+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:35:08.974+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:08.973+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:35:08.981+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:35:09.000+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:09.000+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:35:09.028+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:09.028+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:35:09.061+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.104 seconds
+[2025-08-08T09:36:06.988+0500] {processor.py:161} INFO - Started process (PID=76855) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:36:06.992+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:36:06.993+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:06.992+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:36:07.003+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:36:07.027+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:07.026+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:36:07.058+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:07.058+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:36:07.094+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.110 seconds
+[2025-08-08T09:37:08.100+0500] {processor.py:161} INFO - Started process (PID=77156) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:37:08.102+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:37:08.103+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:08.102+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:37:08.113+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:37:08.133+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:08.132+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:37:08.153+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:08.153+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:37:08.183+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.091 seconds
+[2025-08-08T09:38:07.999+0500] {processor.py:161} INFO - Started process (PID=77386) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:38:08.001+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:38:08.002+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:08.001+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:38:08.010+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:38:08.029+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:08.029+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:38:08.051+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:08.051+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:38:08.076+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.080 seconds
+[2025-08-08T09:39:07.645+0500] {processor.py:161} INFO - Started process (PID=77579) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:39:07.646+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:39:07.647+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:07.647+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:39:07.653+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:39:07.669+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:07.669+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:39:07.695+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:07.695+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:39:07.720+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.078 seconds
+[2025-08-08T09:40:04.585+0500] {processor.py:161} INFO - Started process (PID=78168) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:40:04.588+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:40:04.590+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:04.589+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:40:04.602+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:40:04.621+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:04.620+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:40:04.639+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:04.638+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:40:04.661+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.082 seconds
+[2025-08-08T09:41:06.960+0500] {processor.py:161} INFO - Started process (PID=78669) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:41:06.969+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:41:06.970+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:06.969+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:41:06.977+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:41:06.995+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:06.995+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:41:07.016+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:07.016+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:41:07.041+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.085 seconds
+[2025-08-08T09:42:09.969+0500] {processor.py:161} INFO - Started process (PID=79228) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:42:09.970+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:42:09.974+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:09.974+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:42:09.982+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:42:10.003+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:10.003+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:42:10.033+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:10.033+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:42:10.061+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.098 seconds
+[2025-08-08T09:43:11.226+0500] {processor.py:161} INFO - Started process (PID=80962) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:43:11.234+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:43:11.236+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:11.235+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:43:11.241+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:43:11.257+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:11.257+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:43:11.275+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:11.274+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:43:11.296+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.074 seconds
+[2025-08-08T09:44:13.247+0500] {processor.py:161} INFO - Started process (PID=84289) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:44:13.249+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:44:13.250+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:13.250+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:44:13.258+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:44:13.280+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:13.280+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:44:13.304+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:13.303+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:44:13.330+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.086 seconds
+[2025-08-08T09:45:18.912+0500] {processor.py:161} INFO - Started process (PID=85947) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:45:18.913+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:45:18.914+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:18.913+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:45:18.921+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:45:18.943+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:18.943+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:45:18.962+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:18.962+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:45:18.987+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.083 seconds
+[2025-08-08T09:46:22.100+0500] {processor.py:161} INFO - Started process (PID=89083) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:46:22.109+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:46:22.110+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:22.110+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:46:22.121+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:46:22.141+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:22.141+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:46:22.162+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:22.162+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:46:22.188+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.093 seconds
+[2025-08-08T09:47:29.496+0500] {processor.py:161} INFO - Started process (PID=90313) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:47:29.505+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:47:29.508+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:29.507+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:47:29.518+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:47:29.546+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:29.546+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:47:29.580+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:29.579+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:47:29.615+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.124 seconds
+[2025-08-08T09:48:34.384+0500] {processor.py:161} INFO - Started process (PID=91056) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:48:34.393+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:48:34.394+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:34.393+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:48:34.400+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:48:34.415+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:34.415+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:48:34.433+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:34.433+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:48:34.454+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.073 seconds
+[2025-08-08T09:49:42.461+0500] {processor.py:161} INFO - Started process (PID=100143) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:49:42.471+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:49:42.472+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:42.472+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:49:42.485+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:49:42.506+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:42.506+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:49:42.552+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:42.552+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:49:42.717+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.264 seconds
+[2025-08-08T09:50:37.331+0500] {processor.py:161} INFO - Started process (PID=107479) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:50:37.344+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:50:37.345+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:37.345+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:50:37.356+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:50:37.385+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:37.384+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:50:37.404+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:37.404+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:50:37.437+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.110 seconds
+[2025-08-08T09:51:30.042+0500] {processor.py:161} INFO - Started process (PID=114846) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:51:30.054+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:51:30.055+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:30.055+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:51:30.064+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:51:30.084+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:30.084+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:51:30.231+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:30.231+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:51:30.260+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.222 seconds
+[2025-08-08T09:52:19.538+0500] {processor.py:161} INFO - Started process (PID=119236) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:52:19.547+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:52:19.548+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:19.548+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:52:19.557+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:52:19.574+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:19.574+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:52:19.597+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:19.596+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:52:19.624+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.090 seconds
+[2025-08-08T09:53:27.737+0500] {processor.py:161} INFO - Started process (PID=119629) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:53:27.747+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:53:27.750+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:27.749+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:53:27.764+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:53:27.783+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:27.783+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:53:27.801+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:27.801+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:53:27.822+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.095 seconds
+[2025-08-08T09:54:39.827+0500] {processor.py:161} INFO - Started process (PID=119887) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:54:39.837+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:54:39.839+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:39.838+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:54:39.851+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:54:39.870+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:39.870+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:54:39.888+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:39.888+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:54:39.914+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.093 seconds
+[2025-08-08T09:55:42.379+0500] {processor.py:161} INFO - Started process (PID=120090) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:55:42.381+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:55:42.383+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:42.382+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:55:42.393+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:55:42.411+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:42.411+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:55:42.429+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:42.429+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:55:42.450+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.077 seconds
+[2025-08-08T09:56:43.011+0500] {processor.py:161} INFO - Started process (PID=120241) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:56:43.022+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:56:43.025+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:43.023+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:56:43.043+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:56:43.061+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:43.061+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:56:43.079+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:43.079+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:56:43.107+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.106 seconds
+[2025-08-08T09:57:43.950+0500] {processor.py:161} INFO - Started process (PID=120421) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:57:43.959+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:57:43.960+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:43.959+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:57:43.966+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:57:43.981+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:43.981+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:57:43.999+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:43.999+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:57:44.021+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.074 seconds
+[2025-08-08T09:58:45.982+0500] {processor.py:161} INFO - Started process (PID=120580) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:58:45.993+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:58:45.996+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:45.995+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:58:46.010+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:58:46.028+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:46.028+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:58:46.046+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:46.046+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:58:46.067+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.095 seconds
+[2025-08-08T09:59:53.057+0500] {processor.py:161} INFO - Started process (PID=120748) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:59:53.065+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T09:59:53.066+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:53.066+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:59:53.072+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T09:59:53.087+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:53.086+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:59:53.105+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:53.105+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T09:59:53.126+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.073 seconds
+[2025-08-08T10:00:46.328+0500] {processor.py:161} INFO - Started process (PID=120917) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:00:46.339+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T10:00:46.342+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:46.341+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:00:46.355+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:00:46.373+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:46.373+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:00:46.391+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:46.391+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T10:00:46.413+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.094 seconds
+[2025-08-08T10:01:47.202+0500] {processor.py:161} INFO - Started process (PID=121075) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:01:47.211+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T10:01:47.212+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:47.211+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:01:47.221+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:01:47.242+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:47.242+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:01:47.260+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:47.260+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T10:01:47.281+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.083 seconds
+[2025-08-08T10:02:50.709+0500] {processor.py:161} INFO - Started process (PID=121234) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:02:50.717+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T10:02:50.718+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:50.718+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:02:50.724+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:02:50.739+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:50.739+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:02:50.758+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:50.758+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T10:02:50.779+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.075 seconds
+[2025-08-08T10:03:54.226+0500] {processor.py:161} INFO - Started process (PID=121402) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:03:54.234+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T10:03:54.236+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:54.235+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:03:54.241+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:03:54.256+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:54.256+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:03:54.274+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:54.274+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T10:03:54.295+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.072 seconds
+[2025-08-08T10:04:57.831+0500] {processor.py:161} INFO - Started process (PID=121590) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:04:57.842+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-08-08T10:04:57.845+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:57.843+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:04:57.859+0500] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py
+[2025-08-08T10:04:57.877+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:57.877+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:04:57.896+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:57.895+0500] {dag.py:3823} INFO - Setting next_dagrun for latest_only to 2025-08-08 00:00:00+00:00, run_after=2025-08-08 04:00:00+00:00
+[2025-08-08T10:04:57.917+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_latest_only.py took 0.095 seconds

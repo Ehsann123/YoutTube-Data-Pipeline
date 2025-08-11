@@ -1,0 +1,483 @@
+[2025-08-08T09:03:34.823+0500] {processor.py:161} INFO - Started process (PID=67814) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:03:34.824+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:03:34.826+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:34.825+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:03:34.840+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:03:34.859+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:34.859+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:03:34.869+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:34.869+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:03:34.895+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.082 seconds
+[2025-08-08T09:04:26.454+0500] {processor.py:161} INFO - Started process (PID=68250) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:04:26.463+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:04:26.464+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:26.463+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:04:26.473+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:04:26.492+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:26.492+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:04:26.502+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:26.502+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:04:26.524+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:05:05.528+0500] {processor.py:161} INFO - Started process (PID=68376) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:05.537+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:05:05.538+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:05.538+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:05.550+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:05.570+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:05.569+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:05:05.580+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:05.580+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:05:05.600+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.075 seconds
+[2025-08-08T09:05:51.430+0500] {processor.py:161} INFO - Started process (PID=68511) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:51.432+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:05:51.434+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:51.433+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:51.453+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:05:51.472+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:51.472+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:05:51.483+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:51.482+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:05:51.504+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2025-08-08T09:06:49.584+0500] {processor.py:161} INFO - Started process (PID=68679) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:06:49.586+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:06:49.587+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:49.586+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:06:49.600+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:06:49.620+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:49.619+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:06:49.630+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:49.629+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:06:49.653+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:07:49.159+0500] {processor.py:161} INFO - Started process (PID=68847) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:07:49.168+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:07:49.169+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:49.168+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:07:49.179+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:07:49.198+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:49.198+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:07:49.208+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:49.207+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:07:49.228+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.072 seconds
+[2025-08-08T09:08:50.643+0500] {processor.py:161} INFO - Started process (PID=69055) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:08:50.653+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:08:50.655+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:50.654+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:08:50.675+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:08:50.697+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:50.696+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:08:50.707+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:50.707+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:08:50.728+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.092 seconds
+[2025-08-08T09:09:45.325+0500] {processor.py:161} INFO - Started process (PID=69208) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:09:45.334+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:09:45.335+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:45.334+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:09:45.348+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:09:45.370+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:45.370+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:09:45.380+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:45.380+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:09:45.401+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2025-08-08T09:10:41.002+0500] {processor.py:161} INFO - Started process (PID=69396) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:10:41.012+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:10:41.014+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:41.013+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:10:41.035+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:10:41.057+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:41.056+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:10:41.067+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:41.067+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:10:41.093+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-08-08T09:11:41.735+0500] {processor.py:161} INFO - Started process (PID=69567) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:11:41.744+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:11:41.745+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:41.745+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:11:41.755+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:11:41.774+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:41.774+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:11:41.784+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:41.784+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:11:41.806+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.074 seconds
+[2025-08-08T09:12:39.132+0500] {processor.py:161} INFO - Started process (PID=69733) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:12:39.142+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:12:39.144+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:39.143+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:12:39.164+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:12:39.186+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:39.185+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:12:39.196+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:39.196+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:12:39.226+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-08-08T09:13:37.230+0500] {processor.py:161} INFO - Started process (PID=69912) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:13:37.239+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:13:37.240+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:37.240+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:13:37.252+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:13:37.274+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:37.274+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:13:37.284+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:37.284+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:13:37.306+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2025-08-08T09:14:33.034+0500] {processor.py:161} INFO - Started process (PID=70072) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:14:33.044+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:14:33.048+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:33.046+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:14:33.069+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:14:33.089+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:33.089+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:14:33.099+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:33.099+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:14:33.120+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-08-08T09:15:31.218+0500] {processor.py:161} INFO - Started process (PID=70272) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:15:31.228+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:15:31.230+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:31.229+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:15:31.259+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:15:31.281+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:31.281+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:15:31.291+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:31.291+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:15:31.318+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-08-08T09:16:32.577+0500] {processor.py:161} INFO - Started process (PID=70459) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:16:32.587+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:16:32.589+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:32.588+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:16:32.618+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:16:32.641+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:32.641+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:16:32.651+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:32.651+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:16:32.672+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-08-08T09:17:17.833+0500] {processor.py:161} INFO - Started process (PID=70897) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:17:17.842+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:17:17.843+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:17.842+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:17:17.853+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:17:17.872+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:17.872+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:17:17.883+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:17.883+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:17:17.905+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.075 seconds
+[2025-08-08T09:18:02.283+0500] {processor.py:161} INFO - Started process (PID=71049) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:18:02.293+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:18:02.295+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:02.294+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:18:02.314+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:18:02.334+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:02.333+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:18:02.344+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:02.344+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:18:02.366+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.090 seconds
+[2025-08-08T09:19:04.746+0500] {processor.py:161} INFO - Started process (PID=71237) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:19:04.756+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:19:04.758+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:04.757+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:19:04.778+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:19:04.798+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:04.798+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:19:04.808+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:04.808+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:19:04.835+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.095 seconds
+[2025-08-08T09:20:06.177+0500] {processor.py:161} INFO - Started process (PID=71421) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:20:06.187+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:20:06.189+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:06.188+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:20:06.209+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:20:06.231+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:06.230+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:20:06.241+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:06.241+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:20:06.262+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.092 seconds
+[2025-08-08T09:21:04.396+0500] {processor.py:161} INFO - Started process (PID=71606) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:21:04.406+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:21:04.408+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:04.407+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:21:04.429+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:21:04.450+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:04.450+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:21:04.460+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:04.460+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:21:04.487+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-08-08T09:22:02.221+0500] {processor.py:161} INFO - Started process (PID=71763) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:02.230+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:22:02.233+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:02.232+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:02.262+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:02.285+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:02.285+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:22:02.295+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:02.295+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:22:02.323+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2025-08-08T09:22:44.216+0500] {processor.py:161} INFO - Started process (PID=71878) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:44.224+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:22:44.226+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:44.225+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:44.235+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:22:44.254+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:44.254+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:22:44.264+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:44.264+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:22:44.285+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:23:26.941+0500] {processor.py:161} INFO - Started process (PID=72003) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:23:26.951+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:23:26.953+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:26.952+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:23:26.974+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:23:26.996+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:26.996+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:23:27.006+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:27.006+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:23:27.027+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-08-08T09:24:08.704+0500] {processor.py:161} INFO - Started process (PID=72169) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:24:08.705+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:24:08.706+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:08.705+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:24:08.721+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:24:08.744+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:08.744+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:24:08.757+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:08.756+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:24:08.792+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.092 seconds
+[2025-08-08T09:25:07.123+0500] {processor.py:161} INFO - Started process (PID=72911) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:25:07.125+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:25:07.126+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:07.125+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:25:07.140+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:25:07.169+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:07.169+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:25:07.180+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:07.180+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:25:07.211+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-08-08T09:26:03.907+0500] {processor.py:161} INFO - Started process (PID=73086) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:03.908+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:26:03.909+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:03.908+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:03.921+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:03.942+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:03.942+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:26:03.955+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:03.955+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:26:03.986+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.083 seconds
+[2025-08-08T09:26:58.438+0500] {processor.py:161} INFO - Started process (PID=73280) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:58.439+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:26:58.440+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:58.439+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:58.453+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:26:58.476+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:58.476+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:26:58.489+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:58.489+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:26:58.518+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.084 seconds
+[2025-08-08T09:27:59.132+0500] {processor.py:161} INFO - Started process (PID=73509) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:27:59.134+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:27:59.135+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:59.135+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:27:59.146+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:27:59.167+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:59.167+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:27:59.178+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:59.177+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:27:59.202+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:28:55.582+0500] {processor.py:161} INFO - Started process (PID=73670) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:28:55.583+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:28:55.584+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:55.584+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:28:55.595+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:28:55.614+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:55.614+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:28:55.625+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:55.625+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:28:55.647+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.068 seconds
+[2025-08-08T09:29:53.145+0500] {processor.py:161} INFO - Started process (PID=73826) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:29:53.153+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:29:53.154+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:53.154+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:29:53.164+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:29:53.184+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:53.184+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:29:53.195+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:53.195+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:29:53.219+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2025-08-08T09:30:47.976+0500] {processor.py:161} INFO - Started process (PID=74432) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:30:47.977+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:30:47.979+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:47.978+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:30:47.991+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:30:48.014+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:48.014+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:30:48.026+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:48.025+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:30:48.051+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2025-08-08T09:31:50.701+0500] {processor.py:161} INFO - Started process (PID=74827) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:31:50.702+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:31:50.703+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:50.702+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:31:50.718+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:31:50.748+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:50.748+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:31:50.762+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:50.762+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:31:50.794+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-08-08T09:32:51.783+0500] {processor.py:161} INFO - Started process (PID=75003) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:32:51.792+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:32:51.793+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:51.793+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:32:51.808+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:32:51.835+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:51.834+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:32:51.849+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:51.849+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:32:51.873+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-08-08T09:33:43.323+0500] {processor.py:161} INFO - Started process (PID=75146) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:33:43.332+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:33:43.334+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:43.333+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:33:43.345+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:33:43.374+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:43.373+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:33:43.388+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:43.388+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:33:43.420+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-08-08T09:34:46.633+0500] {processor.py:161} INFO - Started process (PID=76404) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:34:46.642+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:34:46.644+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:46.643+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:34:46.661+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:34:46.686+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:46.686+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:34:46.700+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:46.700+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:34:46.727+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-08-08T09:35:43.907+0500] {processor.py:161} INFO - Started process (PID=76645) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:35:43.908+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:35:43.909+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:43.909+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:35:43.920+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:35:43.940+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:43.939+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:35:43.950+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:43.950+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:35:43.972+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.068 seconds
+[2025-08-08T09:36:44.816+0500] {processor.py:161} INFO - Started process (PID=77074) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:36:44.817+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:36:44.818+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:44.818+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:36:44.836+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:36:44.863+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:44.863+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:36:44.875+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:44.875+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:36:44.900+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.088 seconds
+[2025-08-08T09:37:46.568+0500] {processor.py:161} INFO - Started process (PID=77321) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:37:46.571+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:37:46.572+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:46.572+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:37:46.593+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:37:46.615+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:46.615+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:37:46.626+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:46.626+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:37:46.652+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2025-08-08T09:38:42.980+0500] {processor.py:161} INFO - Started process (PID=77514) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:38:42.981+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:38:42.982+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:42.981+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:38:42.994+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:38:43.016+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:43.015+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:38:43.027+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:43.027+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:38:43.053+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.076 seconds
+[2025-08-08T09:39:41.410+0500] {processor.py:161} INFO - Started process (PID=77693) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:39:41.411+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:39:41.412+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:41.412+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:39:41.424+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:39:41.446+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:41.445+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:39:41.459+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:41.459+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:39:41.487+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2025-08-08T09:40:41.737+0500] {processor.py:161} INFO - Started process (PID=78519) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:40:41.747+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:40:41.749+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:41.748+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:40:41.768+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:40:41.789+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:41.788+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:40:41.800+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:41.799+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:40:41.821+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.090 seconds
+[2025-08-08T09:41:45.653+0500] {processor.py:161} INFO - Started process (PID=78959) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:41:45.661+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:41:45.663+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:45.662+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:41:45.675+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:41:45.695+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:45.695+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:41:45.705+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:45.705+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:41:45.726+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2025-08-08T09:42:45.745+0500] {processor.py:161} INFO - Started process (PID=80360) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:42:45.746+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:42:45.747+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:45.746+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:42:45.767+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:42:45.790+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:45.789+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:42:45.802+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:45.802+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:42:45.827+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.088 seconds
+[2025-08-08T09:43:28.084+0500] {processor.py:161} INFO - Started process (PID=81664) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:43:28.095+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:43:28.100+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:28.096+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:43:28.145+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:43:28.187+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:28.187+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:43:28.203+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:28.203+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:43:28.238+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.167 seconds
+[2025-08-08T09:44:31.336+0500] {processor.py:161} INFO - Started process (PID=85010) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:44:31.345+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:44:31.346+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:31.345+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:44:31.357+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:44:31.380+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:31.379+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:44:31.391+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:31.391+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:44:31.416+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.084 seconds
+[2025-08-08T09:45:14.516+0500] {processor.py:161} INFO - Started process (PID=85920) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:14.524+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:45:14.525+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:14.525+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:14.535+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:14.556+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:14.556+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:45:14.568+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:14.568+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:45:14.590+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.078 seconds
+[2025-08-08T09:45:57.208+0500] {processor.py:161} INFO - Started process (PID=87417) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:57.210+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:45:57.211+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:57.211+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:57.224+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:45:57.245+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:57.245+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:45:57.258+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:57.257+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:45:57.289+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2025-08-08T09:46:42.787+0500] {processor.py:161} INFO - Started process (PID=89172) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:46:42.796+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:46:42.800+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:42.798+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:46:42.824+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:46:42.847+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:42.847+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:46:42.861+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:42.861+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:46:43.003+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.220 seconds
+[2025-08-08T09:47:28.482+0500] {processor.py:161} INFO - Started process (PID=90303) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:47:28.492+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:47:28.495+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:28.494+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:47:28.523+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:47:28.555+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:28.555+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:47:28.565+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:28.565+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:47:28.586+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.113 seconds
+[2025-08-08T09:48:31.933+0500] {processor.py:161} INFO - Started process (PID=91052) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:48:31.942+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:48:31.943+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:31.942+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:48:31.953+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:48:31.971+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:31.971+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:48:31.982+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:31.981+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:48:32.003+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:49:36.282+0500] {processor.py:161} INFO - Started process (PID=99332) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:49:36.291+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:49:36.292+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:36.292+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:49:36.306+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:49:36.332+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:36.332+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:49:36.342+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:36.342+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:49:36.376+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-08-08T09:50:31.021+0500] {processor.py:161} INFO - Started process (PID=106667) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:50:31.032+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:50:31.033+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:31.033+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:50:31.047+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:50:31.088+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:31.087+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:50:31.105+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:31.104+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:50:31.136+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.118 seconds
+[2025-08-08T09:51:24.244+0500] {processor.py:161} INFO - Started process (PID=114035) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:51:24.245+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:51:24.246+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:24.246+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:51:24.260+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:51:24.285+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:24.284+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:51:24.403+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:24.403+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:51:24.441+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.202 seconds
+[2025-08-08T09:52:14.162+0500] {processor.py:161} INFO - Started process (PID=119215) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:52:14.168+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:52:14.171+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:14.169+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:52:14.206+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:52:14.247+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:14.247+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:52:14.262+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:14.261+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:52:14.297+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.144 seconds
+[2025-08-08T09:53:00.813+0500] {processor.py:161} INFO - Started process (PID=119468) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:00.823+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:53:00.824+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:00.824+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:00.841+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:00.873+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:00.872+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:53:00.889+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:00.888+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:53:00.920+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.112 seconds
+[2025-08-08T09:53:45.076+0500] {processor.py:161} INFO - Started process (PID=119723) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:45.084+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:53:45.086+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:45.085+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:45.096+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:53:45.115+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:45.115+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:53:45.125+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:45.125+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:53:45.152+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2025-08-08T09:54:32.252+0500] {processor.py:161} INFO - Started process (PID=119869) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:54:32.261+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:54:32.263+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:32.262+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:54:32.274+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:54:32.293+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:32.293+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:54:32.303+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:32.303+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:54:32.325+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.077 seconds
+[2025-08-08T09:55:19.004+0500] {processor.py:161} INFO - Started process (PID=120039) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:55:19.006+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:55:19.008+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:19.007+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:55:19.021+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:55:19.039+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:19.039+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:55:19.050+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:19.050+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:55:19.071+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:56:18.608+0500] {processor.py:161} INFO - Started process (PID=120174) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:18.618+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:56:18.620+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:18.620+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:18.640+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:18.660+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:18.660+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:56:18.671+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:18.671+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:56:18.692+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.090 seconds
+[2025-08-08T09:56:59.425+0500] {processor.py:161} INFO - Started process (PID=120280) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:59.428+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:56:59.430+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:59.429+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:59.447+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:56:59.466+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:59.465+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:56:59.476+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:59.476+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:56:59.497+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2025-08-08T09:58:00.539+0500] {processor.py:161} INFO - Started process (PID=120465) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:00.548+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:58:00.549+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:00.548+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:00.559+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:00.577+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:00.577+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:58:00.587+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:00.587+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:58:00.609+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.073 seconds
+[2025-08-08T09:58:44.817+0500] {processor.py:161} INFO - Started process (PID=120578) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:44.826+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:58:44.828+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:44.827+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:44.848+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:58:44.869+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:44.868+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:58:44.879+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:44.879+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:58:44.900+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.090 seconds
+[2025-08-08T09:59:28.887+0500] {processor.py:161} INFO - Started process (PID=120689) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:59:28.896+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T09:59:28.898+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:28.897+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:59:28.914+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T09:59:28.935+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:28.935+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:59:28.946+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:28.945+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T09:59:28.967+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.083 seconds
+[2025-08-08T10:00:24.169+0500] {processor.py:161} INFO - Started process (PID=120863) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:00:24.179+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:00:24.181+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:24.180+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:00:24.201+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:00:24.222+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:24.222+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:00:24.232+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:24.232+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:00:24.254+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2025-08-08T10:01:22.931+0500] {processor.py:161} INFO - Started process (PID=121016) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:01:22.940+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:01:22.942+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:22.941+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:01:22.957+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:01:22.980+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:22.980+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:01:22.991+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:22.990+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:01:23.013+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.087 seconds
+[2025-08-08T10:02:07.011+0500] {processor.py:161} INFO - Started process (PID=121118) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:02:07.012+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:02:07.013+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:07.013+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:02:07.026+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:02:07.047+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:07.047+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:02:07.057+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:07.057+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:02:07.078+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.071 seconds
+[2025-08-08T10:03:09.186+0500] {processor.py:161} INFO - Started process (PID=121277) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:03:09.195+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:03:09.198+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:09.197+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:03:09.228+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:03:09.250+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:09.250+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:03:09.260+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:09.260+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:03:09.287+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds
+[2025-08-08T10:04:12.283+0500] {processor.py:161} INFO - Started process (PID=121447) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:04:12.293+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:04:12.295+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:12.294+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:04:12.318+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:04:12.339+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:12.339+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:04:12.349+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:12.349+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:04:12.370+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2025-08-08T10:05:15.668+0500] {processor.py:161} INFO - Started process (PID=121669) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:05:15.669+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-08-08T10:05:15.670+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:05:15.670+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:05:15.682+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-08-08T10:05:15.702+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:05:15.702+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:05:15.715+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:05:15.714+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-08-08T10:05:15.736+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.071 seconds

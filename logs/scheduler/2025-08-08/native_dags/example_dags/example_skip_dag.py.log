@@ -1,0 +1,546 @@
+[2025-08-08T09:03:33.275+0500] {processor.py:161} INFO - Started process (PID=67806) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:03:33.278+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:03:33.281+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:33.279+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:03:33.294+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:03:33.311+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:33.311+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:03:33.329+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:03:33.329+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:03:33.350+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds
+[2025-08-08T09:04:24.176+0500] {processor.py:161} INFO - Started process (PID=68241) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:04:24.185+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:04:24.186+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:24.185+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:04:24.193+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:04:24.209+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:24.209+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:04:24.227+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:04:24.227+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:04:24.248+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:05:03.115+0500] {processor.py:161} INFO - Started process (PID=68372) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:03.124+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:05:03.125+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:03.124+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:03.133+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:03.148+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:03.148+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:05:03.166+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:03.166+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:05:03.187+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:05:48.367+0500] {processor.py:161} INFO - Started process (PID=68503) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:48.376+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:05:48.377+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:48.376+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:48.384+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:05:48.400+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:48.400+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:05:48.419+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:05:48.418+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:05:48.439+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:06:45.652+0500] {processor.py:161} INFO - Started process (PID=68667) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:06:45.661+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:06:45.662+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:45.661+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:06:45.669+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:06:45.685+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:45.685+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:06:45.703+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:06:45.703+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:06:45.725+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.077 seconds
+[2025-08-08T09:07:44.442+0500] {processor.py:161} INFO - Started process (PID=68840) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:07:44.452+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:07:44.454+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:44.453+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:07:44.463+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:07:44.479+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:44.479+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:07:44.496+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:07:44.496+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:07:44.518+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.083 seconds
+[2025-08-08T09:08:26.025+0500] {processor.py:161} INFO - Started process (PID=68966) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:08:26.035+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:08:26.038+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:26.037+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:08:26.058+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:08:26.076+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:26.076+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:08:26.093+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:08:26.093+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:08:26.116+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-08-08T09:09:23.263+0500] {processor.py:161} INFO - Started process (PID=69156) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:09:23.274+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:09:23.276+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:23.275+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:09:23.294+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:09:23.311+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:23.311+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:09:23.329+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:09:23.329+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:09:23.350+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-08-08T09:10:17.923+0500] {processor.py:161} INFO - Started process (PID=69319) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:10:17.925+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:10:17.927+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:17.926+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:10:17.940+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:10:17.957+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:17.957+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:10:17.974+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:10:17.974+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:10:17.995+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.078 seconds
+[2025-08-08T09:11:18.401+0500] {processor.py:161} INFO - Started process (PID=69487) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:11:18.410+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:11:18.411+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:18.411+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:11:18.419+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:11:18.435+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:18.435+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:11:18.453+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:18.453+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:11:18.476+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.077 seconds
+[2025-08-08T09:11:59.982+0500] {processor.py:161} INFO - Started process (PID=69614) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:11:59.992+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:11:59.995+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:11:59.994+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:12:00.010+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:12:00.026+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:00.025+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:12:00.043+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:00.043+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:12:00.064+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:12:54.597+0500] {processor.py:161} INFO - Started process (PID=69767) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:12:54.606+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:12:54.608+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:54.607+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:12:54.618+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:12:54.637+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:54.637+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:12:54.656+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:12:54.655+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:12:54.677+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.083 seconds
+[2025-08-08T09:13:53.167+0500] {processor.py:161} INFO - Started process (PID=69950) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:13:53.178+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:13:53.180+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:53.179+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:13:53.194+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:13:53.211+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:53.211+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:13:53.229+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:13:53.229+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:13:53.250+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:14:50.562+0500] {processor.py:161} INFO - Started process (PID=70115) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:14:50.563+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:14:50.564+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:50.563+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:14:50.572+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:14:50.587+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:50.587+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:14:50.605+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:14:50.605+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:14:50.626+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.067 seconds
+[2025-08-08T09:15:48.548+0500] {processor.py:161} INFO - Started process (PID=70313) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:15:48.557+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:15:48.558+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:48.557+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:15:48.565+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:15:48.581+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:48.581+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:15:48.599+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:15:48.599+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:15:48.621+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.076 seconds
+[2025-08-08T09:16:31.089+0500] {processor.py:161} INFO - Started process (PID=70456) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:16:31.098+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:16:31.099+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:31.098+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:16:31.109+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:16:31.127+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:31.127+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:16:31.145+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:16:31.145+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:16:31.170+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.084 seconds
+[2025-08-08T09:17:15.517+0500] {processor.py:161} INFO - Started process (PID=70892) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:17:15.526+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:17:15.528+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:15.527+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:17:15.536+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:17:15.552+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:15.552+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:17:15.571+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:15.571+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:17:15.593+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.078 seconds
+[2025-08-08T09:17:59.989+0500] {processor.py:161} INFO - Started process (PID=71046) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:17:59.992+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:17:59.995+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:17:59.994+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:18:00.010+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:18:00.027+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:00.027+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:18:00.046+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:00.046+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:18:00.067+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.088 seconds
+[2025-08-08T09:18:41.720+0500] {processor.py:161} INFO - Started process (PID=71173) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:18:41.730+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:18:41.732+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:41.731+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:18:41.748+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:18:41.767+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:41.767+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:18:41.785+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:18:41.785+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:18:41.807+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.094 seconds
+[2025-08-08T09:19:24.342+0500] {processor.py:161} INFO - Started process (PID=71294) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:19:24.353+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:19:24.356+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:24.354+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:19:24.375+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:19:24.393+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:24.393+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:19:24.411+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:19:24.411+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:19:24.432+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-08-08T09:20:05.013+0500] {processor.py:161} INFO - Started process (PID=71420) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:20:05.015+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:20:05.016+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:05.015+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:20:05.028+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:20:05.044+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:05.043+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:20:05.062+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:20:05.062+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:20:05.083+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:21:03.235+0500] {processor.py:161} INFO - Started process (PID=71604) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:21:03.236+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:21:03.237+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:03.236+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:21:03.245+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:21:03.260+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:03.260+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:21:03.278+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:21:03.278+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:21:03.299+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.067 seconds
+[2025-08-08T09:22:01.080+0500] {processor.py:161} INFO - Started process (PID=71757) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:01.081+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:22:01.082+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:01.081+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:01.090+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:01.105+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:01.105+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:22:01.123+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:01.123+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:22:01.145+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.068 seconds
+[2025-08-08T09:22:43.048+0500] {processor.py:161} INFO - Started process (PID=71876) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:43.057+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:22:43.058+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:43.057+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:43.066+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:22:43.081+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:43.081+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:22:43.099+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:22:43.099+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:22:43.120+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:23:26.278+0500] {processor.py:161} INFO - Started process (PID=72001) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:23:26.287+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:23:26.288+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:26.287+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:23:26.298+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:23:26.316+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:26.316+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:23:26.335+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:23:26.334+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:23:26.356+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.081 seconds
+[2025-08-08T09:24:06.962+0500] {processor.py:161} INFO - Started process (PID=72114) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:24:06.971+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:24:06.972+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:06.971+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:24:06.979+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:24:06.994+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:06.994+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:24:07.013+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:24:07.013+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:24:07.035+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.075 seconds
+[2025-08-08T09:25:05.664+0500] {processor.py:161} INFO - Started process (PID=72907) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:25:05.666+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:25:05.672+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:05.667+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:25:05.680+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:25:05.701+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:05.701+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:25:05.724+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:25:05.724+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:25:05.756+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-08-08T09:26:02.421+0500] {processor.py:161} INFO - Started process (PID=73083) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:02.422+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:26:02.423+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:02.423+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:02.432+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:02.452+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:02.451+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:26:02.475+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:02.475+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:26:02.505+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.088 seconds
+[2025-08-08T09:26:55.983+0500] {processor.py:161} INFO - Started process (PID=73273) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:55.984+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:26:55.985+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:55.985+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:55.995+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:26:56.013+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:56.013+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:26:56.034+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:26:56.034+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:26:56.064+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds
+[2025-08-08T09:27:36.984+0500] {processor.py:161} INFO - Started process (PID=73443) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:27:36.986+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:27:36.987+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:36.986+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:27:36.997+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:27:37.016+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:37.016+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:27:37.038+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:27:37.038+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:27:37.065+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.084 seconds
+[2025-08-08T09:28:31.360+0500] {processor.py:161} INFO - Started process (PID=73591) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:28:31.361+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:28:31.362+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:31.362+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:28:31.372+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:28:31.392+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:31.392+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:28:31.417+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:28:31.417+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:28:31.450+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:29:12.288+0500] {processor.py:161} INFO - Started process (PID=73715) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:29:12.289+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:29:12.290+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:12.290+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:29:12.298+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:29:12.314+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:12.314+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:29:12.333+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:29:12.332+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:29:12.357+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.072 seconds
+[2025-08-08T09:30:07.998+0500] {processor.py:161} INFO - Started process (PID=73907) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:30:07.999+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:30:08.000+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:07.999+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:30:08.008+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:30:08.024+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:08.024+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:30:08.043+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:30:08.043+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:30:08.066+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.071 seconds
+[2025-08-08T09:31:06.997+0500] {processor.py:161} INFO - Started process (PID=74663) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:06.998+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:31:06.999+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:06.999+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:07.007+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:07.023+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:07.023+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:31:07.041+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:07.041+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:31:07.062+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.067 seconds
+[2025-08-08T09:31:49.243+0500] {processor.py:161} INFO - Started process (PID=74822) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:49.244+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:31:49.246+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:49.245+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:49.255+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:31:49.271+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:49.271+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:31:49.293+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:31:49.292+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:31:49.321+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.081 seconds
+[2025-08-08T09:32:30.804+0500] {processor.py:161} INFO - Started process (PID=74948) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:32:30.806+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:32:30.807+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:30.807+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:32:30.817+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:32:30.835+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:30.834+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:32:30.855+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:32:30.855+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:32:30.881+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.081 seconds
+[2025-08-08T09:33:25.227+0500] {processor.py:161} INFO - Started process (PID=75098) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:33:25.229+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:33:25.230+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:25.229+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:33:25.240+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:33:25.259+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:25.258+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:33:25.281+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:33:25.281+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:33:25.309+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds
+[2025-08-08T09:34:22.004+0500] {processor.py:161} INFO - Started process (PID=76325) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:34:22.005+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:34:22.006+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:22.006+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:34:22.015+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:34:22.036+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:22.036+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:34:22.058+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:34:22.058+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:34:22.087+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.088 seconds
+[2025-08-08T09:35:02.114+0500] {processor.py:161} INFO - Started process (PID=76478) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:02.123+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:35:02.124+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:02.124+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:02.133+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:02.151+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:02.151+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:35:02.177+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:02.177+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:35:02.211+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.103 seconds
+[2025-08-08T09:35:42.759+0500] {processor.py:161} INFO - Started process (PID=76634) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:42.760+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:35:42.761+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:42.760+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:42.769+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:35:42.786+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:42.786+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:35:42.806+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:35:42.806+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:35:42.829+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.074 seconds
+[2025-08-08T09:36:42.190+0500] {processor.py:161} INFO - Started process (PID=77067) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:36:42.191+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:36:42.192+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:42.192+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:36:42.202+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:36:42.226+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:42.226+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:36:42.248+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:36:42.248+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:36:42.275+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.089 seconds
+[2025-08-08T09:37:23.810+0500] {processor.py:161} INFO - Started process (PID=77234) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:37:23.811+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:37:23.812+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:23.812+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:37:23.824+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:37:23.843+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:23.842+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:37:23.864+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:37:23.864+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:37:23.890+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.084 seconds
+[2025-08-08T09:38:04.007+0500] {processor.py:161} INFO - Started process (PID=77372) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:38:04.008+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:38:04.009+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:04.009+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:38:04.026+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:38:04.050+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:04.050+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:38:04.074+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:38:04.074+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:38:04.104+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.104 seconds
+[2025-08-08T09:39:02.447+0500] {processor.py:161} INFO - Started process (PID=77561) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:02.448+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:39:02.450+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:02.449+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:02.459+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:02.478+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:02.478+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:39:02.502+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:02.502+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:39:02.531+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.088 seconds
+[2025-08-08T09:39:59.729+0500] {processor.py:161} INFO - Started process (PID=78081) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:59.730+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:39:59.731+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:59.731+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:59.739+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:39:59.756+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:59.756+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:39:59.775+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:39:59.775+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:39:59.798+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.072 seconds
+[2025-08-08T09:40:39.910+0500] {processor.py:161} INFO - Started process (PID=78501) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:40:39.920+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:40:39.922+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:39.921+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:40:39.936+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:40:39.954+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:39.954+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:40:39.972+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:40:39.972+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:40:39.994+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.089 seconds
+[2025-08-08T09:41:21.596+0500] {processor.py:161} INFO - Started process (PID=78770) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:41:21.597+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:41:21.599+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:21.598+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:41:21.608+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:41:21.631+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:21.631+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:41:21.654+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:41:21.653+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:41:21.680+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.087 seconds
+[2025-08-08T09:42:03.561+0500] {processor.py:161} INFO - Started process (PID=79181) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:03.571+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:42:03.573+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:03.572+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:03.587+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:03.607+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:03.607+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:42:03.628+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:03.628+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:42:03.654+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-08-08T09:42:44.501+0500] {processor.py:161} INFO - Started process (PID=80294) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:44.511+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:42:44.514+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:44.513+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:44.540+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:42:44.595+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:44.595+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:42:44.633+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:42:44.632+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:42:44.660+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.169 seconds
+[2025-08-08T09:43:25.539+0500] {processor.py:161} INFO - Started process (PID=81411) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:43:25.548+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:43:25.552+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:25.551+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:43:25.562+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:43:25.583+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:25.583+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:43:25.607+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:43:25.606+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:43:25.639+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.104 seconds
+[2025-08-08T09:44:06.848+0500] {processor.py:161} INFO - Started process (PID=84154) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:06.849+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:44:06.850+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:06.850+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:06.858+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:06.880+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:06.879+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:44:06.903+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:06.903+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:44:06.935+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.090 seconds
+[2025-08-08T09:44:50.626+0500] {processor.py:161} INFO - Started process (PID=85784) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:50.636+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:44:50.637+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:50.637+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:50.651+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:44:50.672+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:50.672+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:44:50.692+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:44:50.692+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:44:50.817+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.195 seconds
+[2025-08-08T09:45:35.336+0500] {processor.py:161} INFO - Started process (PID=86204) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:45:35.345+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:45:35.346+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:35.346+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:45:35.359+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:45:35.384+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:35.383+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:45:35.407+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:45:35.407+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:45:35.438+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-08-08T09:46:17.097+0500] {processor.py:161} INFO - Started process (PID=88975) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:46:17.107+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:46:17.109+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:17.108+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:46:17.127+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:46:17.164+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:17.164+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:46:17.200+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:46:17.200+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:46:17.237+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.148 seconds
+[2025-08-08T09:47:01.382+0500] {processor.py:161} INFO - Started process (PID=89983) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:01.392+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:47:01.394+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:01.393+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:01.407+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:01.424+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:01.424+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:47:01.442+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:01.442+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:47:01.468+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.092 seconds
+[2025-08-08T09:47:45.433+0500] {processor.py:161} INFO - Started process (PID=90899) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:45.442+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:47:45.443+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:45.442+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:45.454+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:47:45.474+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:45.474+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:47:45.496+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:47:45.496+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:47:45.521+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:48:28.205+0500] {processor.py:161} INFO - Started process (PID=91045) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:48:28.214+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:48:28.216+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:28.215+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:48:28.227+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:48:28.246+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:28.246+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:48:28.269+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:48:28.269+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:48:28.294+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:49:11.237+0500] {processor.py:161} INFO - Started process (PID=95784) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:49:11.252+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:49:11.254+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:11.253+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:49:11.262+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:49:11.288+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:11.288+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:49:11.308+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:49:11.307+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:49:11.341+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.114 seconds
+[2025-08-08T09:50:01.019+0500] {processor.py:161} INFO - Started process (PID=102374) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:01.022+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:50:01.024+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:01.024+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:01.037+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:01.062+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:01.062+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:50:01.222+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:01.221+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:50:01.246+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.238 seconds
+[2025-08-08T09:50:56.622+0500] {processor.py:161} INFO - Started process (PID=110143) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:56.626+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:50:56.627+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:56.626+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:56.641+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:50:56.661+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:56.660+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:50:56.686+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:50:56.686+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:50:56.725+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.109 seconds
+[2025-08-08T09:51:49.112+0500] {processor.py:161} INFO - Started process (PID=117554) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:51:49.121+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:51:49.122+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:49.122+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:51:49.133+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:51:49.151+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:49.151+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:51:49.172+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:51:49.171+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:51:49.207+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-08-08T09:52:36.309+0500] {processor.py:161} INFO - Started process (PID=119373) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:52:36.318+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:52:36.320+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:36.319+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:52:36.333+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:52:36.353+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:36.352+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:52:36.371+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:52:36.371+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:52:36.496+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.193 seconds
+[2025-08-08T09:53:22.319+0500] {processor.py:161} INFO - Started process (PID=119596) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:53:22.327+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:53:22.328+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:22.328+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:53:22.336+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:53:22.353+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:22.352+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:53:22.371+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:53:22.370+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:53:22.397+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.081 seconds
+[2025-08-08T09:54:06.066+0500] {processor.py:161} INFO - Started process (PID=119800) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:06.076+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:54:06.079+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:06.078+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:06.098+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:06.116+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:06.116+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:54:06.232+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:06.232+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:54:06.261+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.204 seconds
+[2025-08-08T09:54:56.686+0500] {processor.py:161} INFO - Started process (PID=119957) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:56.695+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:54:56.697+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:56.696+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:56.712+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:54:56.731+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:56.731+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:54:56.749+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:54:56.749+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:54:56.778+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-08-08T09:55:39.849+0500] {processor.py:161} INFO - Started process (PID=120085) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:55:39.851+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:55:39.853+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:39.852+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:55:39.866+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:55:39.882+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:39.882+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:55:39.900+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:55:39.900+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:55:39.922+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.079 seconds
+[2025-08-08T09:56:39.662+0500] {processor.py:161} INFO - Started process (PID=120233) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:56:39.672+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:56:39.675+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:39.673+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:56:39.694+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:56:39.712+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:39.712+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:56:39.731+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:56:39.730+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:56:39.752+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-08-08T09:57:39.612+0500] {processor.py:161} INFO - Started process (PID=120414) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:57:39.621+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:57:39.622+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:39.621+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:57:39.630+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:57:39.646+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:39.645+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:57:39.663+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:57:39.663+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:57:39.684+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.078 seconds
+[2025-08-08T09:58:20.796+0500] {processor.py:161} INFO - Started process (PID=120516) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:58:20.806+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:58:20.809+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:20.807+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:58:20.830+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:58:20.848+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:20.848+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:58:20.866+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:58:20.866+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:58:20.888+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-08-08T09:59:02.692+0500] {processor.py:161} INFO - Started process (PID=120615) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:02.702+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:59:02.704+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:02.703+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:02.721+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:02.739+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:02.739+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:59:02.757+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:02.757+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:59:02.779+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T09:59:47.987+0500] {processor.py:161} INFO - Started process (PID=120738) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:47.997+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T09:59:48.000+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:47.999+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:48.023+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T09:59:48.043+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:48.043+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T09:59:48.061+0500] {logging_mixin.py:188} INFO - [2025-08-08T09:59:48.061+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T09:59:48.083+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-08-08T10:00:41.486+0500] {processor.py:161} INFO - Started process (PID=120903) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:00:41.496+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:00:41.499+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:41.498+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:00:41.519+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:00:41.537+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:41.537+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:00:41.555+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:00:41.555+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:00:41.580+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-08-08T10:01:21.302+0500] {processor.py:161} INFO - Started process (PID=121012) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:01:21.311+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:01:21.313+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:21.312+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:01:21.329+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:01:21.348+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:21.348+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:01:21.367+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:01:21.366+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:01:21.388+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-08-08T10:02:02.375+0500] {processor.py:161} INFO - Started process (PID=121111) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:02.385+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:02:02.388+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:02.387+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:02.409+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:02.427+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:02.427+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:02:02.445+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:02.445+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:02:02.467+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-08-08T10:02:44.773+0500] {processor.py:161} INFO - Started process (PID=121222) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:44.782+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:02:44.783+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:44.783+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:44.793+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:02:44.812+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:44.812+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:02:44.830+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:02:44.830+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:02:44.858+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.089 seconds
+[2025-08-08T10:03:28.064+0500] {processor.py:161} INFO - Started process (PID=121338) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:03:28.074+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:03:28.077+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:28.076+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:03:28.097+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:03:28.115+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:28.115+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:03:28.133+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:03:28.132+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:03:28.157+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.103 seconds
+[2025-08-08T10:04:09.282+0500] {processor.py:161} INFO - Started process (PID=121436) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:09.292+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:04:09.295+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:09.294+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:09.316+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:09.335+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:09.335+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:04:09.353+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:09.352+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:04:09.380+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-08-08T10:04:51.491+0500] {processor.py:161} INFO - Started process (PID=121547) to work on /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:51.501+0500] {processor.py:830} INFO - Processing file /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-08-08T10:04:51.502+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:51.501+0500] {dagbag.py:538} INFO - Filling up the DagBag from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:51.511+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-08-08T10:04:51.527+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:51.527+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-08-08T10:04:51.545+0500] {logging_mixin.py:188} INFO - [2025-08-08T10:04:51.545+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-08-07 00:00:00+00:00, run_after=2025-08-08 00:00:00+00:00
+[2025-08-08T10:04:51.568+0500] {processor.py:183} INFO - Processing /home/otc/Desktop/AF_Prj1/venv/lib/python3.11/site-packages/airflow/example_dags/example_skip_dag.py took 0.082 seconds
